@@ -240,13 +240,13 @@ function initMoments() {
   if (!momentsSection) return;
 
   const captions = [
-    'Side by side',
-    'Forever begins'
+    'Forever begins',
+    'Side by side'
   ];
 
   const photos = [
-    'assets/couple/samkit_komal_window.jpg',
-    'assets/couple/samkit_komal_mountains.jpg'
+    'assets/couple/samkit_komal_mountains.jpg',
+    'assets/couple/samkit_komal_window.jpg'
   ];
 
   const tilts = [-0.7, 0.7];
