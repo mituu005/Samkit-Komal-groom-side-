@@ -1816,6 +1816,17 @@ body.is-sealed .site-footer { display: none; }
 .ev-name-sub {
   font-size: 0.74em;
 }
+.ev-name-theme {
+  display: block;
+  margin-top: 1.6cqw;
+  font-family: var(--font-body);
+  font-style: italic;
+  font-weight: 600;
+  font-size: 4.3cqw;
+  line-height: 1.25;
+  letter-spacing: 0.04em;
+  color: var(--wine);
+}
 .ev-kicker {
   display: block;
   margin-bottom: 1.8cqw;
